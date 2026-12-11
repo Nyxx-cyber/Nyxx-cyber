@@ -43,7 +43,9 @@ I build across the whole stack, from SQL Server back-ends and legacy modernisati
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-## Featured project
+## Featured projects
+
+**[Property Investment Calculator](https://github.com/Nyxx-cyber/property-investment-calculator)** · [live demo](https://nyxx-cyber.github.io/property-investment-calculator/): a South African buy-to-let calculator covering bond repayments, SARS transfer duty, cash flow, yields, break-even rent and a 10-year projection with an interactive SVG chart. Vanilla JavaScript, unit-tested, with CI on GitHub Actions.
 
 **[Partner4life website redesign concept](https://github.com/Nyxx-cyber/partner4life-redesign-concept)**: a full rebuild of a medical-billing company's website in JavaScript and SQL. Node.js/Express API, SQLite plus a SQL Server schema, an admin dashboard, an interactive South Africa coverage map, and Google Lighthouse scores of 100 across the board.
 
