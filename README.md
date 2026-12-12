@@ -45,11 +45,15 @@ I build across the whole stack, from SQL Server back-ends and legacy modernisati
 
 ## Featured projects
 
-**[Property Investment Calculator](https://github.com/Nyxx-cyber/property-investment-calculator)** · [live demo](https://nyxx-cyber.github.io/property-investment-calculator/): a South African buy-to-let calculator covering bond repayments, SARS transfer duty, cash flow, yields, break-even rent and a 10-year projection with an interactive SVG chart. Vanilla JavaScript, unit-tested, with CI on GitHub Actions.
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[Content Planner](https://github.com/Nyxx-cyber/social-content-planner)** | Plan and approve social media posts for multiple clients: monthly calendar, approval workflow, and a private review link for each client | C#, ASP.NET Core 10 MVC, EF Core, SQL Server, xUnit |
+| **[IT Helpdesk](https://github.com/Nyxx-cyber/it-helpdesk)** | Ticketing system with roles, SLA timers, internal notes, an audit trail and a stats dashboard | Node.js, Express, SQL (SQLite), vanilla JS |
+| **[Property Investment Calculator](https://github.com/Nyxx-cyber/property-investment-calculator)** · [live demo](https://nyxx-cyber.github.io/property-investment-calculator/) | South African buy-to-let calculator: bond, SARS transfer duty, cash flow, yields and a 10-year projection | JavaScript, SVG, GitHub Pages |
+| **[Quiz Generator](https://github.com/Nyxx-cyber/ai-quiz-generator)** | Turns study notes into multiple-choice quizzes with the Claude API, checking every question against the notes | Python, Claude API, Pydantic, Streamlit |
+| **[Shorts Tracker](https://github.com/Nyxx-cyber/shorts-tracker)** | Tracks YouTube Shorts performance over time and shows the best days and times to post | Python, YouTube Data API, SQLite |
+| **[Partner4life redesign concept](https://github.com/Nyxx-cyber/partner4life-redesign-concept)** | Full rebuild of a medical-billing company's website, with an admin dashboard and Lighthouse scores of 100 | Node.js, Express, SQL |
 
-**[Partner4life website redesign concept](https://github.com/Nyxx-cyber/partner4life-redesign-concept)**: a full rebuild of a medical-billing company's website in JavaScript and SQL. Node.js/Express API, SQLite plus a SQL Server schema, an admin dashboard, an interactive South Africa coverage map, and Google Lighthouse scores of 100 across the board.
-
-More projects coming soon.
 
 ## Education
 
